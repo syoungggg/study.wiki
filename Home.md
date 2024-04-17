@@ -12,7 +12,7 @@ Welcome to the study wiki!
 ### 용어 목록
 * 용어1
 * 용어2
- * 용어 2-1
+        *용어 2-1
 # 문서링크
 [Test](https://github.com/sinbba77/study)
 
